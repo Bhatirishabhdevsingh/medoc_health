@@ -55,7 +55,7 @@ Rishabhadev Singh
 
 🌐 Portfolio
 
-🔗 https://bhatirishabha.netlify.app
+🔗 https://rishabha.netlify.app
 
 📌 Contact
 
